@@ -1,0 +1,27 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <UseWPF>true</UseWPF>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <AssemblyName>GeradorEscalas</AssemblyName>
+    <RootNamespace>GeradorEscalas</RootNamespace>
+    <Version>1.2.0</Version>
+    <Product>Gerador de Escalas</Product>
+    <!-- Ícone do executável (Explorer, atalhos, barra de tarefas) -->
+    <ApplicationIcon>app.ico</ApplicationIcon>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- Ícone também embutido para as janelas (barra de título) -->
+    <Resource Include="app.ico" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <!-- Licença Community: gratuita para entidades sem fins lucrativos e empresas com receita anual até US$ 1 milhão -->
+    <PackageReference Include="QuestPDF" Version="2024.10.2" />
+  </ItemGroup>
+
+</Project>

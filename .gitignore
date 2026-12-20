@@ -1,0 +1,36 @@
+# ── Saídas de compilação ──
+bin/
+obj/
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+
+# ── Programa publicado e instalador gerado (refaça com publicar.bat e o Inno Setup) ──
+publish/
+instalador/
+
+# ── Visual Studio / Rider / VS Code ──
+.vs/
+.idea/
+.vscode/
+*.user
+*.suo
+*.userprefs
+*.rsuser
+*.cache
+*.swp
+
+# ── Pacotes NuGet baixados ──
+packages/
+*.nupkg
+
+# ── Sistema operacional ──
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# ── Dados reais e backups (podem conter nomes e telefones; nunca devem ir para o repositório) ──
+dados.json
+*_backup_*.zip
+Backups/
